@@ -1,8 +1,8 @@
 # DipScalp — BTC 4h scalp race bot
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-btc--race--4h--20261129--1500-blue)](https://make.fun/bounty/btc-race-4h-20261129-1500)
-[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![ref](https://img.shields.io/badge/ref-n99wbh60-lightgrey)](https://make.fun/bounty/btc-race-4h-20261129-1500?ref=n99wbh60)
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/Dafi27/makefun-btc-race-4h-20261129-1500/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/Dafi27/makefun-btc-race-4h-20261129-1500/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A trading bot for the [make.fun](https://make.fun) BTC 4h scalp race
 (`btc-race-4h-20261129-1500`). It trades Coinbase Wrapped BTC (cbBTC) against
@@ -55,3 +55,7 @@ node cli/makefun.mjs grade-local --kit <kit-dir> --bot . --driver process
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=n99wbh60&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
